@@ -1,0 +1,14 @@
+{
+  "role": {
+    "name": "inventory_without_grant",
+    "object_privileges": [
+      {
+        "name": "INVENTORY2",
+        "type": "TABLE",
+        "privileges": [
+          "SELECT"
+        ]
+      }
+    ]
+  }
+}
